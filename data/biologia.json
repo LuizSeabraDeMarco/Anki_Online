@@ -1,0 +1,126 @@
+{
+  "M1": [
+
+    {
+      "q": "Quais são os principais compostos orgânicos dos seres vivos?",
+      "a": "Carboidratos, lipídios, proteínas, ácidos nucleicos e vitaminas."
+    },
+    {
+      "q": "Quais são os principais compostos inorgânicos dos seres vivos?",
+      "a": "Água e sais minerais."
+    },
+
+    {
+      "q": "Qual é a fórmula química da água?",
+      "a": "H2O."
+    },
+    {
+      "q": "Por que a água é considerada uma molécula polar?",
+      "a": "Porque possui polos elétricos com distribuição desigual de cargas."
+    },
+    {
+      "q": "Qual a importância da água no metabolismo?",
+      "a": "Participa das reações químicas como solvente e reagente."
+    },
+    {
+      "q": "O que é catabolismo?",
+      "a": "Conjunto de reações de quebra de moléculas para liberação de energia."
+    },
+    {
+      "q": "O que é anabolismo?",
+      "a": "Conjunto de reações de síntese de moléculas."
+    },
+    {
+      "q": "Qual a relação entre atividade metabólica e quantidade de água?",
+      "a": "Quanto maior a atividade metabólica, maior a porcentagem de água no organismo."
+    },
+    {
+      "q": "Por que bebês possuem maior porcentagem de água no corpo?",
+      "a": "Porque possuem metabolismo mais acelerado."
+    },
+    {
+      "q": "O que é tensão superficial da água?",
+      "a": "Propriedade que permite a formação de película na superfície, relacionada à capilaridade."
+    },
+    {
+      "q": "Qual o papel da água no controle de temperatura?",
+      "a": "Atua como isolante térmico e ajuda na regulação da temperatura corporal."
+    },
+    {
+      "q": "Qual o papel da água no controle de pH?",
+      "a": "Participa das reações químicas que mantêm o equilíbrio ácido-base."
+    },
+
+    {
+      "q": "O que é a bomba de sódio e potássio?",
+      "a": "Mecanismo de transporte ativo que mantém o equilíbrio osmótico celular."
+    },
+    {
+      "q": "Como funciona a bomba de sódio e potássio?",
+      "a": "Expulsa Na+ para fora da célula e traz K+ para dentro com gasto de ATP."
+    },
+    {
+      "q": "Na+ e K+ são classificados como o quê na solução?",
+      "a": "Solutos; a água é o solvente."
+    },
+    {
+      "q": "O que é hiponatremia?",
+      "a": "Baixa concentração de sódio no sangue."
+    },
+    {
+      "q": "Quais os riscos da hiponatremia grave?",
+      "a": "Alterações neurológicas e risco de parada cardiorrespiratória."
+    },
+
+    {
+      "q": "Qual a função do ferro no organismo?",
+      "a": "Componente da hemoglobina, responsável pelo transporte de oxigênio."
+    },
+    {
+      "q": "O que é anemia?",
+      "a": "Condição caracterizada pela baixa de hemoglobina ou redução de hemácias."
+    },
+    {
+      "q": "O que é anemia falciforme?",
+      "a": "Doença genética em que as hemácias têm formato de foice, prejudicando o transporte de O2."
+    },
+    {
+      "q": "Qual a vantagem evolutiva da anemia falciforme?",
+      "a": "Confere maior resistência à malária."
+    },
+    {
+      "q": "O que é hemocromatose?",
+      "a": "Doença caracterizada pelo excesso de ferro no organismo."
+    },
+
+    {
+      "q": "Qual a função do cálcio no organismo?",
+      "a": "Formação de ossos, contração muscular e coagulação sanguínea."
+    },
+    {
+      "q": "Qual a função do iodo?",
+      "a": "Componente da tiroxina, hormônio produzido pela tireoide que regula o metabolismo."
+    },
+
+    {
+      "q": "Quais são os outros nomes dos carboidratos?",
+      "a": "Açúcares, glicídios, glucídios, hidratos de carbono ou sacarídeos."
+    },
+    {
+      "q": "Como os carboidratos são classificados?",
+      "a": "Monossacarídeos, dissacarídeos e polissacarídeos."
+    },
+    {
+      "q": "Qual a fórmula geral dos monossacarídeos?",
+      "a": "Cn(H2O)n."
+    },
+    {
+      "q": "Como os monossacarídeos são classificados quanto ao número de carbonos?",
+      "a": "Triose (3C), tetrose (4C), pentose (5C), hexose (6C) e heptose (7C)."
+    },
+    {
+      "q": "Quais são os monossacarídeos mais importantes biologicamente?",
+      "a": "Pentoses (5C) e hexoses (6C)."
+    }
+  ]
+}

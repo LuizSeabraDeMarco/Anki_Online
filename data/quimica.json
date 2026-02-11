@@ -1,0 +1,178 @@
+{
+  "M1": [
+    {
+      "q": "Quais são os estados físicos da matéria?",
+      "a": "Sólido, líquido e gasoso."
+    },
+    {
+      "q": "O que é fusão?",
+      "a": "Passagem do estado sólido para o líquido."
+    },
+    {
+      "q": "O que é ebulição?",
+      "a": "Passagem do estado líquido para o gasoso."
+    },
+    {
+      "q": "O que é liquefação ou condensação?",
+      "a": "Passagem do estado gasoso para o líquido."
+    },
+    {
+      "q": "O que é solidificação?",
+      "a": "Passagem do estado líquido para o sólido."
+    },
+    {
+      "q": "O que é sublimação?",
+      "a": "Passagem direta do sólido para o gasoso ou do gasoso para o sólido."
+    },
+    {
+      "q": "Quais transformações são endotérmicas?",
+      "a": "Fusão, ebulição e sublimação (absorvem calor)."
+    },
+    {
+      "q": "Quais transformações são exotérmicas?",
+      "a": "Solidificação, liquefação e sublimação inversa (liberam calor)."
+    },
+    {
+      "q": "O que é átomo?",
+      "a": "Menor partícula de um elemento químico."
+    },
+    {
+      "q": "O que é molécula?",
+      "a": "Conjunto de dois ou mais átomos ligados quimicamente."
+    },
+    {
+      "q": "O que é substância pura simples?",
+      "a": "Formada por apenas um tipo de elemento químico, como O2 ou N2."
+    },
+    {
+      "q": "O que é substância pura composta?",
+      "a": "Formada por dois ou mais elementos diferentes, como H2O."
+    },
+    {
+      "q": "O que é mistura?",
+      "a": "Junção de duas ou mais substâncias."
+    },
+    {
+      "q": "O que é mistura homogênea?",
+      "a": "Mistura com apenas uma fase visível."
+    },
+    {
+      "q": "O que é mistura heterogênea?",
+      "a": "Mistura com duas ou mais fases visíveis."
+    },
+    {
+      "q": "Como identificar substância pura em gráfico de mudança de estado?",
+      "a": "Possui patamar (temperatura constante na mudança)."
+    },
+    {
+      "q": "Como identificar mistura em gráfico de mudança de estado?",
+      "a": "Não possui patamar; a temperatura varia."
+    },
+    {
+      "q": "O que é mistura eutética?",
+      "a": "Mistura com ponto de fusão constante."
+    },
+    {
+      "q": "O que é mistura azeotrópica?",
+      "a": "Mistura com ponto de ebulição constante."
+    },
+    {
+      "q": "O que é alotropia?",
+      "a": "Fenômeno em que um mesmo elemento forma substâncias simples diferentes."
+    },
+    {
+      "q": "Exemplo de alotropia do carbono.",
+      "a": "Grafite e diamante."
+    },
+    {
+      "q": "Exemplo de alotropia do oxigênio.",
+      "a": "O2 e O3."
+    },
+    {
+      "q": "O que é transformação física?",
+      "a": "Mudança que não altera a composição da substância."
+    },
+    {
+      "q": "O que é transformação química?",
+      "a": "Mudança que altera a composição da substância."
+    },
+    {
+      "q": "O que são propriedades gerais da matéria?",
+      "a": "Características comuns a toda matéria, como massa e volume."
+    },
+    {
+      "q": "O que são propriedades específicas físicas?",
+      "a": "Características que identificam substâncias, como densidade, ponto de fusão e ebulição."
+    },
+    {
+      "q": "O que é densidade?",
+      "a": "Relação entre massa e volume (d = m/V)."
+    },
+    {
+      "q": "Qual a diferença entre corpo e objeto?",
+      "a": "Corpo é porção limitada de matéria; objeto é o corpo com função específica."
+    },
+    {
+      "q": "Quais são as etapas básicas do tratamento da água?",
+      "a": "Decantação, filtração, cloração e fluoretação."
+    }
+  ],
+
+  "M2": [
+    {
+      "q": "Métodos de separação para sólido + sólido (heterogênea).",
+      "a": "Peneiração, ventilação, separação magnética, flotação e levigação."
+    },
+    {
+      "q": "Método para sólido + líquido (heterogênea).",
+      "a": "Decantação ou filtração."
+    },
+    {
+      "q": "Método para líquido + líquido (heterogênea).",
+      "a": "Decantação (funil de separação)."
+    },
+    {
+      "q": "Método para sólido + gasoso.",
+      "a": "Filtração (exemplo: aspirador de pó)."
+    },
+    {
+      "q": "Método para sólido + sólido (homogênea).",
+      "a": "Fusão fracionada."
+    },
+    {
+      "q": "Método para sólido + líquido (homogênea).",
+      "a": "Destilação simples."
+    },
+    {
+      "q": "Método para líquido + líquido (homogênea).",
+      "a": "Destilação fracionada."
+    },
+    {
+      "q": "Quando a destilação fracionada não funciona?",
+      "a": "Em misturas azeotrópicas."
+    }
+  ],
+
+  "M3": [
+    {
+      "q": "O que defendia o modelo atômico de Dalton?",
+      "a": "Átomo como esfera maciça e indivisível."
+    },
+    {
+      "q": "O que defendia o modelo de Thomson?",
+      "a": "Átomo como esfera positiva com elétrons incrustados."
+    },
+    {
+      "q": "O que defendia o modelo de Rutherford?",
+      "a": "Átomo com núcleo pequeno e positivo e grande espaço vazio."
+    },
+    {
+      "q": "O que defendia o modelo de Bohr?",
+      "a": "Elétrons em órbitas fixas com níveis de energia definidos."
+    },
+    {
+      "q": "Qual experimento levou Rutherford a propor seu modelo?",
+      "a": "Experimento da lâmina de ouro."
+    }
+  ]
+}

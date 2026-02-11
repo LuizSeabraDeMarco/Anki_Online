@@ -1,0 +1,632 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>StudyDeck Pro - Ultra Edition</title>
+
+<!-- Google Fonts -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;800&display=swap" rel="stylesheet">
+
+<style>
+:root {
+  --bg: #05070a;
+  --panel-bg: rgba(17, 25, 40, 0.75);
+  --card-bg: #1c2128;
+  --primary: #58a6ff;
+  --primary-glow: rgba(88, 166, 255, 0.4);
+  --success: #238636;
+  --error: #da3633;
+  --text: #f0f6fc;
+  --text-dim: #8b949e;
+  --accent: #f0883e;
+  --glass-border: rgba(255, 255, 255, 0.1);
+}
+
+* {
+  box-sizing: border-box;
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  -webkit-tap-highlight-color: transparent;
+}
+
+body {
+  margin: 0;
+  background-color: var(--bg);
+  background-image: 
+    radial-gradient(circle at 10% 20%, rgba(88, 166, 255, 0.15) 0%, transparent 40%),
+    radial-gradient(circle at 90% 80%, rgba(240, 136, 62, 0.15) 0%, transparent 40%);
+  color: var(--text);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  padding: 20px;
+  overflow-x: hidden;
+}
+
+/* ANIMATION KEYFRAMES */
+@keyframes fadeInScale {
+  from { opacity: 0; transform: scale(0.95) translateY(10px); }
+  to { opacity: 1; transform: scale(1) translateY(0); }
+}
+
+@keyframes slideInUp {
+  from { transform: translateY(20px); opacity: 0; }
+  to { transform: translateY(0); opacity: 1; }
+}
+
+@keyframes float {
+  0% { transform: translateY(0px); }
+  50% { transform: translateY(-10px); }
+  100% { transform: translateY(0px); }
+}
+
+@keyframes successPulse {
+  0% { box-shadow: 0 0 0 0 rgba(35, 134, 54, 0.6); transform: scale(1); }
+  50% { box-shadow: 0 0 30px 10px rgba(35, 134, 54, 0); transform: scale(1.02); }
+  100% { box-shadow: 0 0 0 0 rgba(35, 134, 54, 0); transform: scale(1); }
+}
+
+@keyframes errorPulse {
+  0% { box-shadow: 0 0 0 0 rgba(218, 54, 51, 0.6); transform: translateX(0); }
+  20% { transform: translateX(-5px); }
+  40% { transform: translateX(5px); }
+  60% { transform: translateX(-5px); }
+  80% { transform: translateX(5px); }
+  100% { box-shadow: 0 0 30px 10px rgba(218, 54, 51, 0); transform: translateX(0); }
+}
+
+/* MAIN CONTAINER */
+.app {
+  width: 100%;
+  max-width: 480px;
+  background: var(--panel-bg);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  padding: 30px;
+  border-radius: 28px;
+  border: 1px solid var(--glass-border);
+  box-shadow: 0 20px 50px rgba(0,0,0,0.4);
+  animation: fadeInScale 0.8s cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+
+header {
+  text-align: center;
+  margin-bottom: 25px;
+}
+
+h1 {
+  margin: 0;
+  font-size: 2.2rem;
+  font-weight: 800;
+  background: linear-gradient(135deg, #fff 0%, var(--primary) 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  letter-spacing: -1px;
+}
+
+/* SUBJECT TABS */
+.tabs {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 20px;
+  background: rgba(0, 0, 0, 0.2);
+  padding: 6px;
+  border-radius: 16px;
+  border: 1px solid var(--glass-border);
+  flex-wrap: wrap; /* Permite quebrar linha em telas muito pequenas */
+}
+
+.tab-btn {
+  flex: 1;
+  min-width: 100px; /* Garante que o texto caiba no botão */
+  padding: 10px 5px;
+  border: none;
+  border-radius: 12px;
+  background: transparent;
+  color: var(--text-dim);
+  cursor: pointer;
+  font-weight: 600;
+  font-size: 0.85rem; /* Leve redução para mobile */
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  white-space: nowrap;
+}
+
+@media (max-width: 400px) {
+  .tab-btn {
+    font-size: 0.75rem;
+    min-width: 80px;
+    padding: 8px 4px;
+  }
+  .app {
+    padding: 20px 15px;
+  }
+}
+
+.tab-btn.active {
+  background: var(--primary);
+  color: white;
+  box-shadow: 0 4px 15px var(--primary-glow);
+}
+
+/* MODULE SELECTOR */
+.module-selector-container {
+  margin-bottom: 25px;
+  animation: slideInUp 0.6s ease-out both;
+  animation-delay: 0.2s;
+}
+
+.module-selector-label {
+  font-size: 0.75rem;
+  color: var(--text-dim);
+  margin-bottom: 10px;
+  display: block;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  font-weight: 700;
+}
+
+.module-selector {
+  display: flex;
+  gap: 12px;
+  overflow-x: auto;
+  padding-bottom: 12px;
+  scrollbar-width: none;
+}
+
+.module-selector::-webkit-scrollbar { display: none; }
+
+.module-btn {
+  padding: 10px 20px;
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid var(--glass-border);
+  border-radius: 100px;
+  color: var(--text-dim);
+  cursor: pointer;
+  transition: all 0.3s;
+  font-size: 0.85rem;
+  font-weight: 600;
+  white-space: nowrap;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.module-btn:hover {
+  background: rgba(255, 255, 255, 0.1);
+  border-color: var(--text-dim);
+}
+
+.module-btn.active {
+  background: rgba(88, 166, 255, 0.2);
+  border-color: var(--primary);
+  color: var(--primary);
+  transform: translateY(-2px);
+}
+
+.module-btn .dot {
+  width: 8px;
+  height: 8px;
+  background: var(--text-dim);
+  border-radius: 50%;
+  transition: all 0.3s;
+}
+
+.module-btn.active .dot {
+  background: var(--primary);
+  box-shadow: 0 0 10px var(--primary);
+}
+
+/* CARD SYSTEM */
+.card-container {
+  perspective: 1200px;
+  height: 280px;
+  margin-bottom: 30px;
+  animation: slideInUp 0.6s ease-out both;
+  animation-delay: 0.4s;
+}
+
+.card {
+  width: 100%;
+  height: 100%;
+  position: relative;
+  transform-style: preserve-3d;
+  transition: transform 0.8s cubic-bezier(0.34, 1.56, 0.64, 1);
+  cursor: pointer;
+}
+
+.card.flipped {
+  transform: rotateY(180deg);
+}
+
+.face {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  backface-visibility: hidden;
+  background: linear-gradient(145deg, #1c2128, #111418);
+  border: 1px solid var(--glass-border);
+  border-radius: 24px;
+  padding: 40px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  box-shadow: 0 15px 35px rgba(0,0,0,0.3);
+}
+
+.face.front::before {
+  content: "QUESTION";
+  position: absolute;
+  top: 20px;
+  font-size: 0.7rem;
+  letter-spacing: 3px;
+  color: var(--primary);
+  font-weight: 800;
+  opacity: 0.6;
+}
+
+.face.back {
+  transform: rotateY(180deg);
+  background: linear-gradient(145deg, #161b22, #0d1117);
+}
+
+.face.back::before {
+  content: "ANSWER";
+  position: absolute;
+  top: 20px;
+  font-size: 0.7rem;
+  letter-spacing: 3px;
+  color: var(--accent);
+  font-weight: 800;
+  opacity: 0.6;
+}
+
+.question-text {
+  font-size: 1.4rem;
+  line-height: 1.4;
+  font-weight: 600;
+  color: #fff;
+}
+
+.answer-text {
+  font-size: 1.4rem;
+  color: var(--accent);
+  font-weight: 700;
+  text-shadow: 0 0 15px rgba(240, 136, 62, 0.3);
+}
+
+/* CONTROLS */
+.controls {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 15px;
+  animation: slideInUp 0.6s ease-out both;
+  animation-delay: 0.6s;
+}
+
+.main-btn {
+  grid-column: span 2;
+  padding: 16px;
+  background: rgba(255, 255, 255, 0.05);
+  color: white;
+  border: 1px solid var(--glass-border);
+  border-radius: 16px;
+  font-weight: 700;
+  cursor: pointer;
+  margin-bottom: 5px;
+  transition: all 0.3s;
+  font-size: 1rem;
+}
+
+.main-btn:hover:not(:disabled) {
+  background: rgba(255, 255, 255, 0.1);
+  transform: translateY(-2px);
+}
+
+.answer-btn {
+  padding: 18px;
+  border: none;
+  border-radius: 18px;
+  font-weight: 800;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  transition: all 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+  font-size: 1rem;
+}
+
+.answer-btn:active { transform: scale(0.92); }
+.answer-btn:hover { transform: translateY(-3px); filter: brightness(1.1); }
+
+.btn-wrong { 
+  background: linear-gradient(135deg, #ff4b2b, #da3633); 
+  color: white;
+  box-shadow: 0 8px 20px rgba(218, 54, 51, 0.3);
+}
+
+.btn-correct { 
+  background: linear-gradient(135deg, #56ab2f, #238636); 
+  color: white;
+  box-shadow: 0 8px 20px rgba(35, 134, 54, 0.3);
+}
+
+/* PROGRESS & STATS */
+.progress-container {
+  width: 100%;
+  height: 8px;
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 100px;
+  margin: 30px 0 15px;
+  overflow: hidden;
+  border: 1px solid var(--glass-border);
+}
+
+.progress-fill {
+  height: 100%;
+  background: linear-gradient(90deg, var(--primary), #a5d1ff);
+  width: 0%;
+  transition: width 0.6s cubic-bezier(0.34, 1.56, 0.64, 1);
+  box-shadow: 0 0 10px var(--primary-glow);
+}
+
+.stats-bar {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.85rem;
+  color: var(--text-dim);
+  padding-top: 15px;
+  border-top: 1px solid var(--glass-border);
+}
+
+.stat-item b { color: #fff; font-weight: 800; }
+
+/* FOOTER */
+.footer {
+  margin-top: 25px;
+  text-align: center;
+  font-size: 0.7rem;
+  color: var(--text-dim);
+  opacity: 0.5;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  font-weight: 600;
+  transition: opacity 0.3s;
+}
+
+.footer:hover {
+  opacity: 0.9;
+}
+
+/* FEEDBACK CLASSES */
+.animate-success { animation: successPulse 0.6s ease-out; }
+.animate-error { animation: errorPulse 0.6s ease-out; }
+
+#audio-correct, #audio-wrong { display: none; }
+</style>
+</head>
+
+<body>
+
+<div class="app">
+  <header>
+    <h1>StudyDeck Pro</h1>
+  </header>
+
+  <div class="tabs" id="subject-tabs">
+    <button class="tab-btn active" data-subject="geografia" onclick="switchSubject('geografia')">Geografia</button>
+    <button class="tab-btn" data-subject="biologia" onclick="switchSubject('biologia')">Biologia</button>
+    <button class="tab-btn" data-subject="quimica" onclick="switchSubject('quimica')">Química</button>
+  </div>
+
+  <div class="module-selector-container">
+    <span class="module-selector-label">Módulos Ativos</span>
+    <div class="module-selector" id="module-selector">
+      <!-- Módulos injetados via JS -->
+    </div>
+  </div>
+
+  <div class="card-container">
+    <div class="card" id="card" onclick="flipCard()">
+      <div class="face front">
+        <div class="question-text" id="q-text">Iniciando sistema...</div>
+      </div>
+      <div class="face back">
+        <div class="answer-text" id="a-text">...</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="controls">
+    <button class="main-btn" id="flip-btn" onclick="flipCard()">Girar Carta</button>
+    <button class="answer-btn btn-wrong" onclick="handleAnswer(false)">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M18 6L6 18M6 6l12 12"/></svg>
+      Errei
+    </button>
+    <button class="answer-btn btn-correct" onclick="handleAnswer(true)">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M20 6L9 17l-5-5"/></svg>
+      Acertei
+    </button>
+  </div>
+
+  <div class="progress-container">
+    <div class="progress-fill" id="progress-fill"></div>
+  </div>
+
+  <div class="stats-bar">
+    <div class="stat-item">Acertos: <b id="stat-correct">0</b></div>
+    <div class="stat-item">Erros: <b id="stat-wrong">0</b></div>
+    <div class="stat-item">Restantes: <b id="stat-remain">0</b></div>
+  </div>
+
+  <footer class="footer">
+    Desenvolvido por: Luiz Seabra
+  </footer>
+</div>
+
+<audio id="audio-correct" src="https://assets.mixkit.co/active_storage/sfx/2000/2000-preview.mp3"></audio>
+<audio id="audio-wrong" src="https://assets.mixkit.co/active_storage/sfx/2003/2003-preview.mp3"></audio>
+
+<script>
+let currentSubject = 'geografia';
+let selectedModules = new Set();
+let subjectData = {};
+let deck = [];
+let currentIndex = 0;
+let stats = { correct: 0, wrong: 0 };
+let isFlipped = false;
+
+const card = document.getElementById('card');
+const qText = document.getElementById('q-text');
+const aText = document.getElementById('a-text');
+const moduleSelector = document.getElementById('module-selector');
+const progressFill = document.getElementById('progress-fill');
+const flipBtn = document.getElementById('flip-btn');
+
+async function switchSubject(subject) {
+  currentSubject = subject;
+  selectedModules.clear();
+  
+  document.querySelectorAll('.tab-btn').forEach(btn => {
+    btn.classList.toggle('active', btn.dataset.subject === subject);
+  });
+
+  try {
+    const response = await fetch(`data/${subject}.json`);
+    subjectData = await response.json();
+    
+    renderModules();
+    toggleModule(Object.keys(subjectData)[0]);
+  } catch (error) {
+    console.error("Erro:", error);
+    qText.innerText = "Erro ao carregar dados de " + subject;
+  }
+}
+
+function renderModules() {
+  moduleSelector.innerHTML = '';
+  Object.keys(subjectData).forEach((mod, index) => {
+    const btn = document.createElement('button');
+    btn.className = 'module-btn';
+    btn.style.animation = `slideInUp 0.5s ease-out both ${0.1 * index}s`;
+    btn.innerHTML = `<span class="dot"></span> ${mod}`;
+    btn.dataset.module = mod;
+    btn.onclick = () => toggleModule(mod);
+    moduleSelector.appendChild(btn);
+  });
+}
+
+function toggleModule(modName) {
+  if (selectedModules.has(modName)) {
+    if (selectedModules.size > 1) selectedModules.delete(modName);
+  } else {
+    selectedModules.add(modName);
+  }
+  
+  document.querySelectorAll('.module-btn').forEach(btn => {
+    btn.classList.toggle('active', selectedModules.has(btn.dataset.module));
+  });
+  
+  rebuildDeck();
+}
+
+function rebuildDeck() {
+  deck = [];
+  selectedModules.forEach(mod => {
+    if (subjectData[mod]) deck.push(...subjectData[mod]);
+  });
+  
+  deck.sort(() => Math.random() - 0.5);
+  currentIndex = 0;
+  stats = { correct: 0, wrong: 0 };
+  
+  updateUI();
+  resetCard();
+}
+
+function updateUI() {
+  if (deck.length > 0 && currentIndex < deck.length) {
+    // Fade out effect before text change
+    qText.style.opacity = 0;
+    aText.style.opacity = 0;
+    
+    setTimeout(() => {
+      qText.innerText = deck[currentIndex].q;
+      aText.innerText = deck[currentIndex].a;
+      qText.style.opacity = 1;
+      aText.style.opacity = 1;
+    }, 200);
+    
+    flipBtn.disabled = false;
+  } else if (deck.length === 0) {
+    qText.innerText = "Selecione um módulo para começar.";
+    aText.innerText = "";
+    flipBtn.disabled = true;
+  } else {
+    qText.innerText = "🎉 Sessão Finalizada!";
+    aText.innerText = "Excelente trabalho!";
+    flipBtn.disabled = true;
+  }
+  
+  document.getElementById('stat-correct').innerText = stats.correct;
+  document.getElementById('stat-wrong').innerText = stats.wrong;
+  document.getElementById('stat-remain').innerText = Math.max(0, deck.length - currentIndex);
+  
+  const progress = deck.length > 0 ? (currentIndex / deck.length) * 100 : 0;
+  progressFill.style.width = `${progress}%`;
+}
+
+function flipCard() {
+  if (deck.length === 0 || currentIndex >= deck.length) return;
+  isFlipped = !isFlipped;
+  card.classList.toggle('flipped', isFlipped);
+  flipBtn.innerText = isFlipped ? "Ver Pergunta" : "Girar Carta";
+}
+
+function resetCard() {
+  isFlipped = false;
+  card.classList.remove('flipped');
+  flipBtn.innerText = "Girar Carta";
+}
+
+function handleAnswer(isCorrect) {
+  if (deck.length === 0 || currentIndex >= deck.length) return;
+  
+  const audio = document.getElementById(isCorrect ? 'audio-correct' : 'audio-wrong');
+  audio.currentTime = 0;
+  audio.play().catch(() => {});
+
+  const animClass = isCorrect ? 'animate-success' : 'animate-error';
+  card.classList.add(animClass);
+  setTimeout(() => card.classList.remove(animClass), 600);
+
+  if (isCorrect) stats.correct++;
+  else {
+    stats.wrong++;
+    deck.push(deck[currentIndex]);
+  }
+
+  currentIndex++;
+  
+  if (isFlipped) {
+    resetCard();
+    setTimeout(updateUI, 400);
+  } else {
+    updateUI();
+  }
+}
+
+// Transitions for text
+qText.style.transition = "opacity 0.3s ease";
+aText.style.transition = "opacity 0.3s ease";
+
+// Start with geography
+switchSubject('geografia');
+</script>
+</body>
+</html>

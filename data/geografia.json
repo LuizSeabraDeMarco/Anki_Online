@@ -1,0 +1,182 @@
+{
+  "M1": [
+    {
+      "q": "Qual é o objeto de estudo da Geografia?",
+      "a": "O espaço geográfico."
+    },
+    {
+      "q": "O que é espaço geográfico?",
+      "a": "Espaço produzido e transformado pela ação humana ao longo do tempo."
+    },
+    {
+      "q": "O que é regionalização?",
+      "a": "Divisão do espaço em regiões com características comuns."
+    },
+    {
+      "q": "O que é paisagem geográfica?",
+      "a": "Tudo aquilo que pode ser percebido pelos sentidos em um espaço."
+    },
+    {
+      "q": "Qual a diferença entre paisagem natural e humanizada?",
+      "a": "Natural: sem ação humana significativa. Humanizada: modificada pelo ser humano."
+    },
+    {
+      "q": "O que é lugar na Geografia?",
+      "a": "Espaço de vivência e relações afetivas."
+    },
+    {
+      "q": "O que é território?",
+      "a": "Espaço delimitado a partir de relações de poder."
+    },
+    {
+      "q": "O que é rede geográfica?",
+      "a": "Conjunto de fixos e fluxos que conectam diferentes lugares."
+    },
+    {
+      "q": "O que são fixos?",
+      "a": "Infraestruturas físicas como estradas, portos e cidades."
+    },
+    {
+      "q": "O que são fluxos?",
+      "a": "Movimentos de pessoas, mercadorias, capitais e informações."
+    },
+    {
+      "q": "O que é etnocentrismo?",
+      "a": "Julgar outra cultura a partir dos valores da própria."
+    },
+    {
+      "q": "O que é multiculturalismo?",
+      "a": "Valorização da diversidade cultural."
+    }
+  ],
+
+  "M2": [
+    {
+      "q": "Quais são as três camadas internas da Terra?",
+      "a": "Crosta, manto e núcleo."
+    },
+    {
+      "q": "O que é a crosta terrestre?",
+      "a": "Camada superficial da Terra composta por rochas e minerais."
+    },
+    {
+      "q": "O que ocorre no manto?",
+      "a": "Correntes de convecção."
+    },
+    {
+      "q": "O que são correntes de convecção?",
+      "a": "Movimentos do magma que impulsionam as placas tectônicas."
+    },
+    {
+      "q": "Como se divide o núcleo da Terra?",
+      "a": "Núcleo externo (líquido) e núcleo interno (sólido)."
+    },
+    {
+      "q": "Qual a principal composição do núcleo?",
+      "a": "Ferro e níquel."
+    },
+    {
+      "q": "O que gera o campo magnético da Terra?",
+      "a": "O movimento do núcleo externo."
+    },
+    {
+      "q": "Quais são os três tipos de rochas?",
+      "a": "Magmáticas, sedimentares e metamórficas."
+    },
+    {
+      "q": "Como se formam as rochas magmáticas?",
+      "a": "Pelo resfriamento do magma."
+    },
+    {
+      "q": "Qual a diferença entre rocha magmática intrusiva e extrusiva?",
+      "a": "Intrusiva: resfriamento lento no interior. Extrusiva: resfriamento rápido na superfície."
+    },
+    {
+      "q": "Exemplos de rochas magmáticas.",
+      "a": "Basalto e granito."
+    },
+    {
+      "q": "Como se formam as rochas sedimentares?",
+      "a": "Pela deposição e compactação de sedimentos."
+    },
+    {
+      "q": "Exemplos de rochas sedimentares.",
+      "a": "Calcário e arenito."
+    },
+    {
+      "q": "Como se formam as rochas metamórficas?",
+      "a": "Pela transformação de rochas preexistentes sob pressão e temperatura."
+    },
+    {
+      "q": "Exemplos de rochas metamórficas.",
+      "a": "Mármore e gnaisse."
+    },
+    {
+      "q": "O que é o ciclo das rochas?",
+      "a": "Processo contínuo de transformação entre rochas magmáticas, sedimentares e metamórficas."
+    }
+  ],
+
+  "M3": [
+    {
+      "q": "O que são escudos cristalinos?",
+      "a": "Estruturas geológicas antigas ricas em minerais."
+    },
+    {
+      "q": "O que são bacias sedimentares?",
+      "a": "Áreas de deposição e acúmulo de sedimentos."
+    },
+    {
+      "q": "Qual recurso é comum nas bacias sedimentares?",
+      "a": "Combustíveis fósseis."
+    },
+    {
+      "q": "O que são dobramentos modernos?",
+      "a": "Estruturas geológicas recentes e instáveis."
+    },
+    {
+      "q": "Qual teoria explica o movimento dos continentes?",
+      "a": "Teoria da Tectônica de Placas."
+    },
+    {
+      "q": "O que é deriva continental?",
+      "a": "Movimento dos continentes ao longo do tempo."
+    },
+    {
+      "q": "O que foi a Pangeia?",
+      "a": "Um supercontinente que existiu no passado."
+    },
+    {
+      "q": "Quais são os três tipos de limites de placas?",
+      "a": "Convergente, divergente e conservativo."
+    },
+    {
+      "q": "O que ocorre no limite convergente?",
+      "a": "Subducção e dobramentos."
+    },
+    {
+      "q": "O que ocorre no limite divergente?",
+      "a": "Formação de dorsais e expansão do assoalho oceânico."
+    },
+    {
+      "q": "O que ocorre no limite conservativo?",
+      "a": "Formação de falhas."
+    },
+    {
+      "q": "O que é expansão do assoalho oceânico?",
+      "a": "Formação de nova crosta nas dorsais oceânicas."
+    },
+    {
+      "q": "O que são agentes internos do relevo?",
+      "a": "Processos que atuam no interior da Terra, como tectonismo."
+    },
+    {
+      "q": "O que é tectonismo?",
+      "a": "Movimentos da crosta terrestre."
+    },
+    {
+      "q": "O que é orogênese?",
+      "a": "Formação de montanhas."
+    }
+  ]
+}
