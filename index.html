@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>StudyDeck Pro - Ultra Edition</title>
+<title>Português - Orações e Sentido</title>
 
 <!-- Google Fonts -->
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -57,12 +57,6 @@ body {
   to { transform: translateY(0); opacity: 1; }
 }
 
-@keyframes float {
-  0% { transform: translateY(0px); }
-  50% { transform: translateY(-10px); }
-  100% { transform: translateY(0px); }
-}
-
 @keyframes successPulse {
   0% { box-shadow: 0 0 0 0 rgba(35, 134, 54, 0.6); transform: scale(1); }
   50% { box-shadow: 0 0 30px 10px rgba(35, 134, 54, 0); transform: scale(1.02); }
@@ -107,7 +101,7 @@ h1 {
   letter-spacing: -1px;
 }
 
-/* SUBJECT TABS */
+/* SUBJECT TABS - Simplified for only Portuguese */
 .tabs {
   display: flex;
   gap: 8px;
@@ -116,38 +110,18 @@ h1 {
   padding: 6px;
   border-radius: 16px;
   border: 1px solid var(--glass-border);
-  flex-wrap: wrap; /* Permite quebrar linha em telas muito pequenas */
 }
 
 .tab-btn {
   flex: 1;
-  min-width: 100px; /* Garante que o texto caiba no botão */
   padding: 10px 5px;
   border: none;
   border-radius: 12px;
-  background: transparent;
-  color: var(--text-dim);
-  cursor: pointer;
-  font-weight: 600;
-  font-size: 0.85rem; /* Leve redução para mobile */
-  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
-  white-space: nowrap;
-}
-
-@media (max-width: 400px) {
-  .tab-btn {
-    font-size: 0.75rem;
-    min-width: 80px;
-    padding: 8px 4px;
-  }
-  .app {
-    padding: 20px 15px;
-  }
-}
-
-.tab-btn.active {
   background: var(--primary);
   color: white;
+  cursor: default;
+  font-weight: 600;
+  font-size: 0.9rem;
   box-shadow: 0 4px 15px var(--primary-glow);
 }
 
@@ -249,7 +223,7 @@ h1 {
   background: linear-gradient(145deg, #1c2128, #111418);
   border: 1px solid var(--glass-border);
   border-radius: 24px;
-  padding: 40px;
+  padding: 30px;
   display: flex;
   flex-direction: column;
   align-items: center;
@@ -259,7 +233,7 @@ h1 {
 }
 
 .face.front::before {
-  content: "QUESTION";
+  content: "PERGUNTA";
   position: absolute;
   top: 20px;
   font-size: 0.7rem;
@@ -275,7 +249,7 @@ h1 {
 }
 
 .face.back::before {
-  content: "ANSWER";
+  content: "RESPOSTA";
   position: absolute;
   top: 20px;
   font-size: 0.7rem;
@@ -286,14 +260,14 @@ h1 {
 }
 
 .question-text {
-  font-size: 1.4rem;
+  font-size: 1.2rem;
   line-height: 1.4;
   font-weight: 600;
   color: #fff;
 }
 
 .answer-text {
-  font-size: 1.4rem;
+  font-size: 1.2rem;
   color: var(--accent);
   font-weight: 700;
   text-shadow: 0 0 15px rgba(240, 136, 62, 0.3);
@@ -386,7 +360,6 @@ h1 {
 
 .stat-item b { color: #fff; font-weight: 800; }
 
-/* FOOTER */
 .footer {
   margin-top: 25px;
   text-align: center;
@@ -396,11 +369,6 @@ h1 {
   letter-spacing: 1px;
   text-transform: uppercase;
   font-weight: 600;
-  transition: opacity 0.3s;
-}
-
-.footer:hover {
-  opacity: 0.9;
 }
 
 /* FEEDBACK CLASSES */
@@ -415,17 +383,15 @@ h1 {
 
 <div class="app">
   <header>
-    <h1>StudyDeck Pro</h1>
+    <h1>StudyDeck Português</h1>
   </header>
 
   <div class="tabs" id="subject-tabs">
-    <button class="tab-btn active" data-subject="geografia" onclick="switchSubject('geografia')">Geografia</button>
-    <button class="tab-btn" data-subject="biologia" onclick="switchSubject('biologia')">Biologia</button>
-    <button class="tab-btn" data-subject="quimica" onclick="switchSubject('quimica')">Química</button>
+    <button class="tab-btn">Português</button>
   </div>
 
   <div class="module-selector-container">
-    <span class="module-selector-label">Módulos Ativos</span>
+    <span class="module-selector-label">Matérias Ativas</span>
     <div class="module-selector" id="module-selector">
       <!-- Módulos injetados via JS -->
     </div>
@@ -434,7 +400,7 @@ h1 {
   <div class="card-container">
     <div class="card" id="card" onclick="flipCard()">
       <div class="face front">
-        <div class="question-text" id="q-text">Iniciando sistema...</div>
+        <div class="question-text" id="q-text">Carregando questões...</div>
       </div>
       <div class="face back">
         <div class="answer-text" id="a-text">...</div>
@@ -465,7 +431,7 @@ h1 {
   </div>
 
   <footer class="footer">
-    Desenvolvido por: Luiz Seabra
+    Desenvolvido por: Manus AI
   </footer>
 </div>
 
@@ -473,7 +439,6 @@ h1 {
 <audio id="audio-wrong" src="https://assets.mixkit.co/active_storage/sfx/2003/2003-preview.mp3"></audio>
 
 <script>
-let currentSubject = 'geografia';
 let selectedModules = new Set();
 let subjectData = {};
 let deck = [];
@@ -488,23 +453,18 @@ const moduleSelector = document.getElementById('module-selector');
 const progressFill = document.getElementById('progress-fill');
 const flipBtn = document.getElementById('flip-btn');
 
-async function switchSubject(subject) {
-  currentSubject = subject;
-  selectedModules.clear();
-  
-  document.querySelectorAll('.tab-btn').forEach(btn => {
-    btn.classList.toggle('active', btn.dataset.subject === subject);
-  });
-
+async function loadData() {
   try {
-    const response = await fetch(`data/${subject}.json`);
+    const response = await fetch('portugues.json');
     subjectData = await response.json();
-    
     renderModules();
-    toggleModule(Object.keys(subjectData)[0]);
+    // Ativar todos os módulos por padrão
+    Object.keys(subjectData).forEach(mod => selectedModules.add(mod));
+    updateModuleButtons();
+    rebuildDeck();
   } catch (error) {
-    console.error("Erro:", error);
-    qText.innerText = "Erro ao carregar dados de " + subject;
+    console.error("Erro ao carregar JSON:", error);
+    qText.innerText = "Erro ao carregar dados de Português.";
   }
 }
 
@@ -527,12 +487,14 @@ function toggleModule(modName) {
   } else {
     selectedModules.add(modName);
   }
-  
+  updateModuleButtons();
+  rebuildDeck();
+}
+
+function updateModuleButtons() {
   document.querySelectorAll('.module-btn').forEach(btn => {
     btn.classList.toggle('active', selectedModules.has(btn.dataset.module));
   });
-  
-  rebuildDeck();
 }
 
 function rebuildDeck() {
@@ -551,7 +513,6 @@ function rebuildDeck() {
 
 function updateUI() {
   if (deck.length > 0 && currentIndex < deck.length) {
-    // Fade out effect before text change
     qText.style.opacity = 0;
     aText.style.opacity = 0;
     
@@ -608,7 +569,7 @@ function handleAnswer(isCorrect) {
   if (isCorrect) stats.correct++;
   else {
     stats.wrong++;
-    deck.push(deck[currentIndex]);
+    deck.push(deck[currentIndex]); // Adiciona ao final para repetir
   }
 
   currentIndex++;
@@ -621,12 +582,12 @@ function handleAnswer(isCorrect) {
   }
 }
 
+// Iniciar
+loadData();
+
 // Transitions for text
 qText.style.transition = "opacity 0.3s ease";
 aText.style.transition = "opacity 0.3s ease";
-
-// Start with geography
-switchSubject('geografia');
 </script>
 </body>
 </html>

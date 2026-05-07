@@ -1,0 +1,248 @@
+{
+  "Orações Coordenadas": [
+    {
+      "q": "O que são orações coordenadas?",
+      "a": "Orações coordenadas são aquelas que possuem sentido completo e são sintaticamente independentes entre si, ligadas ou não por conjunções coordenativas."
+    },
+    {
+      "q": "Quais são os tipos de orações coordenadas sindéticas?",
+      "a": "Aditivas, adversativas, alternativas, conclusivas e explicativas."
+    },
+    {
+      "q": "Dê um exemplo de oração coordenada aditiva.",
+      "a": "Ele estuda muito e trabalha bastante."
+    },
+    {
+      "q": "Qual a função da conjunção 'mas' em uma oração coordenada?",
+      "a": "Introduzir uma ideia de oposição ou contraste (adversativa)."
+    },
+    {
+      "q": "Identifique a oração coordenada alternativa: 'Ou você estuda, ou você trabalha.'",
+      "a": "'Ou você estuda' e 'ou você trabalha'."
+    },
+    {
+      "q": "Qual o tipo de oração coordenada em 'Pensei, logo existo'?",
+      "a": "Coordenada conclusiva."
+    },
+    {
+      "q": "Quando uma oração coordenada é assindética?",
+      "a": "Quando não é ligada por conjunção, apenas por vírgula ou outro sinal de pontuação."
+    },
+    {
+      "q": "Exemplo de oração coordenada explicativa.",
+      "a": "Não saia, que está chovendo muito."
+    },
+    {
+      "q": "As orações coordenadas podem ser separadas por ponto e vírgula?",
+      "a": "Sim, especialmente quando são mais longas ou já contêm vírgulas internas."
+    },
+    {
+      "q": "Qual a diferença principal entre oração coordenada e subordinada?",
+      "a": "A coordenada é sintaticamente independente, enquanto a subordinada depende da principal para ter sentido completo."
+    },
+    {
+      "q": "O que significa dizer que orações coordenadas são sintaticamente independentes?",
+      "a": "Significa que cada oração possui sentido completo e não exerce função sintática em relação à outra."
+    },
+    {
+      "q": "Quais são as conjunções coordenativas adversativas mais comuns?",
+      "a": "Mas, porém, todavia, contudo, entretanto, no entanto."
+    },
+    {
+      "q": "Dê um exemplo de oração coordenada aditiva com a conjunção 'nem'.",
+      "a": "Ele não estuda nem trabalha."
+    },
+    {
+      "q": "Qual a diferença de sentido entre 'ou' e 'ora... ora' em orações alternativas?",
+      "a": "'Ou' indica exclusão ou escolha; 'ora... ora' indica alternância de fatos."
+    },
+    {
+      "q": "Em 'Não estudou, logo não passou', qual a relação de sentido?",
+      "a": "Conclusão."
+    },
+    {
+      "q": "Quando a vírgula é obrigatória antes da conjunção 'e' em orações coordenadas?",
+      "a": "Quando o 'e' liga orações com sujeitos diferentes ou quando ele tem valor adversativo."
+    },
+    {
+      "q": "Qual a função da conjunção 'pois' quando vem antes do verbo em orações coordenadas?",
+      "a": "Explicativa."
+    },
+    {
+      "q": "Dê um exemplo de oração coordenada explicativa com 'que'.",
+      "a": "Venha logo, que o filme vai começar."
+    },
+    {
+      "q": "As orações coordenadas assindéticas são sempre separadas por vírgula?",
+      "a": "Não, podem ser separadas por ponto e vírgula ou dois pontos, dependendo da relação de sentido e da extensão."
+    },
+    {
+      "q": "O que é um período composto por coordenação?",
+      "a": "É um período formado por duas ou mais orações coordenadas, que podem ser sindéticas ou assindéticas."
+    }
+  ],
+  "Orações Subordinadas": [
+    {
+      "q": "O que são orações subordinadas?",
+      "a": "Orações subordinadas são aquelas que dependem sintaticamente de uma oração principal para ter sentido completo."
+    },
+    {
+      "q": "Quais são os três tipos principais de orações subordinadas?",
+      "a": "Subordinadas substantivas, adjetivas e adverbiais."
+    },
+    {
+      "q": "Qual a função de uma oração subordinada substantiva?",
+      "a": "Exercer funções sintáticas próprias de um substantivo (sujeito, objeto direto, objeto indireto, complemento nominal, predicativo, aposto)."
+    },
+    {
+      "q": "Dê um exemplo de oração subordinada substantiva subjetiva.",
+      "a": "É necessário que você estude mais."
+    },
+    {
+      "q": "Qual a função de uma oração subordinada adjetiva?",
+      "a": "Exercer função de adjunto adnominal, caracterizando um substantivo da oração principal."
+    },
+    {
+      "q": "Quais são os tipos de orações subordinadas adjetivas?",
+      "a": "Restritivas e explicativas."
+    },
+    {
+      "q": "Diferencie oração subordinada adjetiva restritiva de explicativa.",
+      "a": "A restritiva não usa vírgulas e restringe o sentido do antecedente; a explicativa usa vírgulas e apenas adiciona uma informação sobre o antecedente."
+    },
+    {
+      "q": "Dê um exemplo de oração subordinada adverbial temporal.",
+      "a": "Quando você chegou, eu já estava saindo."
+    },
+    {
+      "q": "Quais são os tipos de orações subordinadas adverbiais?",
+      "a": "Causais, comparativas, concessivas, condicionais, conformativas, consecutivas, finais, proporcionais e temporais."
+    },
+    {
+      "q": "Qual a conjunção típica de uma oração subordinada adverbial condicional?",
+      "a": "Se, caso."
+    },
+    {
+      "q": "Qual a principal característica das orações subordinadas?",
+      "a": "Dependência sintática de uma oração principal."
+    },
+    {
+      "q": "Dê um exemplo de oração subordinada substantiva objetiva direta.",
+      "a": "Eu espero que você venha."
+    },
+    {
+      "q": "Qual a função de uma oração subordinada substantiva completiva nominal?",
+      "a": "Completar o sentido de um nome (substantivo, adjetivo, advérbio) da oração principal."
+    },
+    {
+      "q": "Exemplo de oração subordinada substantiva apositiva.",
+      "a": "Desejo-lhe uma coisa: que seja feliz."
+    },
+    {
+      "q": "Quando uma oração subordinada adjetiva é restritiva?",
+      "a": "Quando restringe o sentido do antecedente, sem vírgulas."
+    },
+    {
+      "q": "Dê um exemplo de oração subordinada adjetiva explicativa.",
+      "a": "O homem, que é um ser racional, comete erros."
+    },
+    {
+      "q": "Qual a função de uma oração subordinada adverbial?",
+      "a": "Exercer função de adjunto adverbial, indicando circunstância (tempo, causa, condição, etc.)."
+    },
+    {
+      "q": "Qual a conjunção típica de uma oração subordinada adverbial causal?",
+      "a": "Porque, já que, visto que."
+    },
+    {
+      "q": "Dê um exemplo de oração subordinada adverbial consecutiva.",
+      "a": "Ele estudou tanto que passou no concurso."
+    },
+    {
+      "q": "A oração subordinada adverbial final é introduzida por quais conjunções?",
+      "a": "Para que, a fim de que."
+    }
+  ],
+  "Relações de Sentido": [
+    {
+      "q": "O que são relações de sentido entre orações?",
+      "a": "São as conexões lógicas e semânticas que se estabelecem entre as orações, indicando adição, oposição, causa, consequência, etc."
+    },
+    {
+      "q": "Qual relação de sentido a conjunção 'embora' estabelece?",
+      "a": "Concessão (ideia de contraste ou quebra de expectativa)."
+    },
+    {
+      "q": "A conjunção 'portanto' indica qual relação de sentido?",
+      "a": "Conclusão."
+    },
+    {
+      "q": "Em 'Ele não veio porque estava doente', qual a relação de sentido?",
+      "a": "Causa."
+    },
+    {
+      "q": "Qual relação de sentido é expressa por 'à medida que'?",
+      "a": "Proporção."
+    },
+    {
+      "q": "A expressão 'para que' geralmente introduz qual relação de sentido?",
+      "a": "Finalidade."
+    },
+    {
+      "q": "Identifique a relação de sentido em 'Ele é tão inteligente quanto o irmão'.",
+      "a": "Comparação."
+    },
+    {
+      "q": "Qual a relação de sentido em 'Caso chova, não sairemos'.",
+      "a": "Condição."
+    },
+    {
+      "q": "A conjunção 'conforme' estabelece qual relação de sentido?",
+      "a": "Conformidade."
+    },
+    {
+      "q": "Em 'Trabalhou tanto que adoeceu', qual a relação de sentido entre as orações?",
+      "a": "Consequência."
+    },
+    {
+      "q": "Qual a relação de sentido expressa pela conjunção 'conquanto'?",
+      "a": "Concessão."
+    },
+    {
+      "q": "Em 'Ele é estudioso, logo será aprovado', qual a relação de sentido?",
+      "a": "Conclusão."
+    },
+    {
+      "q": "A expressão 'desde que' pode indicar quais relações de sentido?",
+      "a": "Tempo ou condição."
+    },
+    {
+      "q": "Qual a relação de sentido em 'Fez o trabalho conforme as instruções'?",
+      "a": "Conformidade."
+    },
+    {
+      "q": "Dê um exemplo de frase com relação de sentido de causa.",
+      "a": "Não fui à festa porque estava doente."
+    },
+    {
+      "q": "Qual a relação de sentido em 'Quanto mais estuda, mais aprende'?",
+      "a": "Proporção."
+    },
+    {
+      "q": "A conjunção 'se' geralmente introduz qual relação de sentido?",
+      "a": "Condição."
+    },
+    {
+      "q": "Em 'Ele falou tão alto que todos ouviram', qual a relação de sentido?",
+      "a": "Consequência."
+    },
+    {
+      "q": "Qual a relação de sentido da conjunção 'e' quando liga ideias opostas?",
+      "a": "Adversidade (ex: 'Ele é rico e não ajuda ninguém')."
+    },
+    {
+      "q": "A expressão 'a fim de que' indica qual relação de sentido?",
+      "a": "Finalidade."
+    }
+  ]
+}
